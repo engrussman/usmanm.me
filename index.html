@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Usman, PhD</title>
+<meta name="description" content="Muhammad Usman, PhD: Postdoctoral Scholar in the Department of Pathology at Stanford University School of Medicine, developing AI for diagnostic pathology. Research, sAIbō, publications, teaching and contact.">
+<meta property="og:title" content="Muhammad Usman, PhD">
+<meta property="og:description" content="Computer scientist developing AI for diagnostic pathology. Postdoctoral Scholar, Department of Pathology, Stanford University School of Medicine.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161616'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23ff8a57' text-anchor='middle'%3EMU%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#161616;--mute:#5c5c5c;--line:#e4e2df;--acc:#d9480f;--acc2:#ff8a57;--soft:#fff1ea;--paper:#f7f6f4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:rgba(217,72,15,.5);text-underline-offset:3px}
+a:hover{color:var(--acc)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px}
+.serif,h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;font-weight:600}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(4vw,16px)}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;z-index:50}
+.skip:focus{left:8px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(22,22,22,.96);color:#fff;backdrop-filter:saturate(1.2)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.bar b{font:600 17px "IBM Plex Serif",serif;white-space:nowrap}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{flex:none;text-decoration:none;color:#d4d4d4;font-size:14px;font-weight:500;padding:8px 10px;border-radius:6px}
+.bar nav a:hover,.bar nav a.on{color:#fff;background:#2a2a2a}
+
+/* hero */
+.hero{background:var(--ink);color:#fff}
+.hd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(36px,5vw,72px) clamp(32px,4vw,56px)}
+.who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 24px;align-items:center}
+.ph{grid-row:span 2;width:clamp(88px,9vw,124px);aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,#ffb08a,var(--acc));display:grid;place-items:center;font:600 clamp(30px,3vw,42px) "IBM Plex Serif",serif;color:#fff;position:relative;overflow:hidden;box-shadow:0 0 0 4px #2a2a2a}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.02;margin:0 0 6px;letter-spacing:-.01em}
+.role{margin:0;color:#cfcfcf;font-size:17px}
+.tag{grid-column:1/-1;margin:22px 0 18px;color:#e8e8e8;font-size:18px;max-width:36em}
+.hl{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
+.hl a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border:1px solid #444;border-radius:8px;text-decoration:none;font-size:15px;color:#fff}
+.hl a:hover{border-color:#fff;color:#fff}
+.hl a.pri{background:var(--acc);border-color:var(--acc)}
+.met{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#333;border-radius:12px;overflow:hidden}
+.met div{background:#1f1f1f;padding:18px 20px}
+.met b{display:block;font:600 clamp(32px,3.6vw,46px)/1 "IBM Plex Serif",serif}
+.met span{color:#bdbdbd;font-size:14px}
+.met .hot b{color:var(--acc2)}
+.src{grid-column:2;font-size:13px;color:#9a9a9a;margin:-14px 0 0}
+
+/* sections */
+.sec{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(20px,4vw,56px);border-top:2px solid var(--ink);padding:24px 0 clamp(48px,6vw,72px)}
+.sec>h2{font-size:26px;line-height:1.15;margin:0}
+.sec>h2 small{display:block;font:400 14px "IBM Plex Sans",sans-serif;color:var(--mute);margin-top:6px}
+main{padding-top:clamp(36px,5vw,64px)}
+.lede{font:500 clamp(20px,2vw,24px)/1.5 "IBM Plex Serif",serif;margin:0 0 24px;max-width:38em}
+.glance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;list-style:none;margin:0;padding:0}
+.glance li{padding:12px 0;border-top:1px solid var(--line)}
+.glance b{display:block;font-size:14px;color:var(--mute);font-weight:500}
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:12px 0;border-top:1px solid var(--line)}
+.news li:first-child{border-top:0;padding-top:0}
+.news time{font-weight:600;font-size:15px;color:var(--acc)}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:32px}
+.themes div{background:var(--paper);border-radius:12px;padding:22px}
+.themes h3{font-size:20px;line-height:1.25;margin:0 0 8px}
+.themes p{margin:0;color:#3d3d3d;font-size:15px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;list-style:none;margin:10px 0 0;padding:0}
+.steps li{background:var(--soft);color:#7a2a07;border-radius:999px;padding:6px 14px;font-weight:500;font-size:15px}
+.steps li.ar{background:none;padding:0;color:var(--acc)}
+.sw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.sw p{margin:0 0 14px}
+.kv{list-style:none;margin:0;padding:0}
+.kv li{padding:12px 0;border-top:1px solid var(--line)}
+.kv b{display:block;font-size:14px;color:var(--mute);font-weight:500;margin-bottom:2px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--acc);color:#fff}
+
+/* publications */
+.pubwrap{border-top:2px solid var(--ink);padding:24px 0 clamp(48px,6vw,72px)}
+.pubhead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.pubhead h2{font-size:26px;margin:0}
+.pubhead p{margin:0;color:var(--mute)}
+.pmain{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.side{position:sticky;top:84px;align-self:start;display:grid;gap:20px}
+.l{display:block;font-weight:600;font-size:14px;margin-bottom:8px}
+#q{width:100%;font:inherit;font-size:16px;min-height:46px;padding:0 14px;border:1px solid #cfccc8;border-radius:10px;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:inherit;font-size:14px;min-height:38px;padding:0 12px;border:1px solid #cfccc8;border-radius:999px;background:#fff;cursor:pointer;color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-weight:500}
+.chk input{width:20px;height:20px;accent-color:var(--acc)}
+#reset{font:inherit;font-size:14px;background:none;border:0;color:var(--acc);cursor:pointer;padding:0;min-height:44px;text-align:left}
+.count{font-size:15px;color:var(--mute);margin:0 0 6px}
+.count b{color:var(--ink)}
+.yr{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;border-top:1px solid var(--ink);padding-top:14px;margin-top:20px}
+.yr:first-child{margin-top:0}
+.yr>h3{font-size:24px;line-height:1;margin:0}
+.yr>h3 small{display:block;font:400 13px "IBM Plex Sans",sans-serif;color:var(--mute);margin-top:6px}
+.yr ol{list-style:none;margin:0;padding:0}
+.yr li{padding:0 0 18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.yr li:last-child{border-bottom:0;margin-bottom:0}
+.t{font:500 19px/1.35 "IBM Plex Serif",serif;margin:0 0 4px}
+.t a{text-decoration:none}
+.a{color:var(--mute);font-size:15px;margin:0}
+.me{color:var(--ink);font-weight:600;background:var(--soft);padding:0 3px;border-radius:3px}
+.v{font-size:15px;margin:2px 0 8px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.row span{font-size:12px;font-weight:500;border-radius:4px;padding:2px 8px;background:#f2f1ef;color:#3d3d3d}
+.row .fa{background:var(--acc);color:#fff}
+.row .em{background:#fff3c4;color:#5c4500}
+.row .act{margin-left:auto;display:flex;gap:4px}
+.row .act a,.row .act button{font:inherit;font-size:13px;font-weight:500;color:var(--mute);background:none;border:0;padding:6px 8px;border-radius:6px;cursor:pointer;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.row .act a:hover,.row .act button:hover{background:#f2f1ef;color:var(--ink)}
+mark{background:#ffe08a;color:inherit;padding:0 1px;border-radius:2px}
+.empty{padding:40px 0;color:var(--mute)}
+
+/* cv lists */
+.cv{list-style:none;margin:0;padding:0}
+.cv>li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+.cv>li:first-child{border-top:0;padding-top:0}
+.cv .d{color:var(--mute);font-size:14px;padding-top:3px;font-variant-numeric:tabular-nums}
+.cv h3{font-size:19px;line-height:1.3;margin:0}
+.cv .o{margin:0 0 4px;color:#3d3d3d}
+.cv p{margin:0;font-size:15px;color:#3d3d3d}
+.cv ul{margin:6px 0 0;padding-left:18px;font-size:15px;color:#3d3d3d}
+.cv ul li{margin-bottom:4px}
+.subh{font:600 18px "IBM Plex Serif",serif;margin:32px 0 12px}
+.subh:first-child{margin-top:0}
+.pills{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.pills li{background:var(--paper);border-radius:999px;padding:5px 12px;font-size:14px}
+
+/* contact */
+.contact{background:var(--ink);color:#fff;padding:clamp(48px,6vw,80px) 0}
+.cg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.contact h2{font-size:clamp(30px,3.6vw,44px);margin:0 0 12px}
+.contact p{color:#cfcfcf;margin:0 0 20px;max-width:32em}
+.mail{font:600 clamp(26px,3.6vw,44px)/1.1 "IBM Plex Serif",serif;color:#fff;overflow-wrap:anywhere;text-decoration-color:var(--acc2)}
+.mail:hover{color:var(--acc2)}
+.addr{color:#cfcfcf;font-style:normal;line-height:1.6}
+footer{background:var(--ink);color:#8f8f8f;font-size:14px;border-top:1px solid #2a2a2a}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:20px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;z-index:60}
+
+@media(max-width:980px){.hd{grid-template-columns:1fr}.src{grid-column:1}.sec{grid-template-columns:1fr;gap:16px}.pmain{grid-template-columns:1fr}.side{position:static}.themes{grid-template-columns:1fr}.sw,.cg{grid-template-columns:1fr}}
+@media(max-width:600px){.yr{grid-template-columns:1fr;gap:8px}.glance{grid-template-columns:1fr}.news li,.cv>li{grid-template-columns:1fr;gap:2px}.row .act{margin-left:0;width:100%}.who{grid-template-columns:1fr}.ph{grid-row:auto;margin-bottom:16px}.bar b{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.bar,.side,.row .act,#toast{display:none}.hero,.contact,footer{background:#fff;color:#000}.pmain{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <b>Muhammad Usman, PhD</b>
+    <nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#news">News</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#saibo">sAIbō</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#honors">Honors</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hd">
+    <div class="who">
+      <div class="ph" id="ph" role="img" aria-label="Muhammad Usman">MU</div>
+      <h1>Muhammad Usman, PhD</h1>
+      <p class="role">Postdoctoral Scholar, Department of Pathology<br>Stanford University School of Medicine</p>
+      <p class="tag">Computer scientist developing AI for diagnostic pathology: measuring tissue biomarkers from any microscope image.</p>
+      <div class="hl" id="hl"></div>
+    </div>
+    <div class="met" id="met"></div>
+    <p class="src" id="src"></p>
+  </div>
+</section>
+
+<main id="main" class="wrap">
+  <section class="sec" id="about">
+    <h2>About</h2>
+    <div>
+      <p class="lede" id="profile"></p>
+      <ul class="glance" id="glance"></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="news">
+    <h2>News</h2>
+    <ul class="news" id="newslist"></ul>
+  </section>
+
+  <section class="sec" id="experience">
+    <h2>Experience<small>Academic and industry positions</small></h2>
+    <ul class="cv" id="exp"></ul>
+  </section>
+
+  <section class="sec" id="education">
+    <h2>Education</h2>
+    <ul class="cv" id="edu"></ul>
+  </section>
+
+  <section class="sec" id="research">
+    <h2>Research<small>Medical imaging AI, now focused on pathology</small></h2>
+    <div>
+      <div class="themes" id="themes"></div>
+      <h3 class="subh">Current project: HER2 dual ISH quantification</h3>
+      <p style="margin:0;max-width:44em" id="cur"></p>
+      <ul class="steps" id="steps"></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="saibo">
+    <h2>sAIbō<small>Research software</small></h2>
+    <div class="sw">
+      <div>
+        <p><b>sAIbō</b> provides AI-assisted biomarker quantification for pathologists, and is the platform through which pathologists in the department use these methods. It accepts pasted screenshots, camera capture and uploaded files, so no whole-slide scanner is required.</p>
+        <p id="conv"></p>
+        <a class="btn" href="https://saibodx.com">Visit saibodx.com ↗</a>
+      </div>
+      <ul class="kv" id="swkv"></ul>
+    </div>
+  </section>
+
+  <section class="pubwrap" id="publications">
+    <div class="pubhead"><h2>Publications</h2><p id="pubsum"></p></div>
+    <div class="pmain">
+      <aside class="side" aria-label="Filter publications">
+        <div><label class="l" for="q">Search titles, authors, venues</label><input id="q" type="search" placeholder="e.g. lung nodule, MRI, Qadir" autocomplete="off"></div>
+        <div><span class="l">Type</span><div class="chips" id="types"></div></div>
+        <div><span class="l">Topic</span><div class="chips" id="topics"></div></div>
+        <label class="chk"><input type="checkbox" id="fa"> First author only</label>
+        <button type="button" id="reset">Clear all filters</button>
+      </aside>
+      <div>
+        <p class="count" id="count" aria-live="polite"></p>
+        <div id="list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="teaching">
+    <h2>Teaching and mentoring</h2>
+    <ul class="cv" id="teach"></ul>
+  </section>
+
+  <section class="sec" id="honors">
+    <h2>Funding and honors</h2>
+    <ul class="cv" id="hon"></ul>
+  </section>
+
+  <section class="sec" id="service">
+    <h2>Service and expertise</h2>
+    <div>
+      <h3 class="subh">Peer reviewer</h3>
+      <ul class="pills" id="rev"></ul>
+      <h3 class="subh">Methods</h3>
+      <ul class="pills" id="methods"></ul>
+      <h3 class="subh">Tools</h3>
+      <ul class="pills" id="tools"></ul>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap cg">
+    <div>
+      <h2>Contact</h2>
+      <p>For collaborations, pathology AI, sAIbō or BIOS 402, email is the best way to reach me.</p>
+      <a class="mail" href="mailto:usmanm@stanford.edu">usmanm@stanford.edu</a>
+    </div>
+    <address class="addr">Department of Pathology<br>Stanford University School of Medicine<br>Stanford, California</address>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Muhammad Usman</span><span id="upd">Last updated December 2026</span></div></footer>
+<div id="toast" hidden></div>
+
+<script src="data.js"></script>
+<script>
+{
+  const C = CV, e = C.esc, $ = id => document.getElementById(id), m = C.metrics;
+
+  // photo: show photo.jpg if it exists, otherwise the initials stay
+  if (C.photo) { const im = new Image(); im.alt = ''; im.onload = () => $('ph').append(im); im.src = C.photo; }
+
+  // links (empty URLs are skipped)
+  $('hl').innerHTML = [['pri', 'mailto:' + C.email, C.email], ['', C.saibo, 'sAIbō ↗'], ['', C.scholar, 'Google Scholar ↗'], ['', C.linkedin, 'LinkedIn ↗']]
+    .filter(x => x[1]).map(([c, u, t]) => `<a class="${c}" href="${e(u)}">${e(t)}</a>`).join('');
+  $('met').innerHTML = [[m.articles, 'Journal articles'], [m.first, 'As first author'], [m.citations.toLocaleString('en-US'), 'Citations', 'hot'], [m.h, 'h-index']]
+    .map(([n, l, c]) => `<div class="${c || ''}"><b>${n}</b><span>${l}</span></div>`).join('');
+  $('src').textContent = `Google Scholar, ${m.asOf}. i10-index ${m.i10}.`;
+
+  // about
+  $('profile').textContent = C.profile;
+  $('glance').innerHTML = [
+    ['Current position', 'Postdoctoral Scholar, Department of Pathology, Stanford University School of Medicine (since March 2025)'],
+    ['PhD', 'Computer Science and Engineering, Seoul National University, 2023'],
+    ['Imaging experience', C.modalities.join(', ')],
+    ['Teaching', 'BIOS 402: An Overview of AI for Computational Pathology']
+  ].map(([k, v]) => `<li><b>${k}</b>${e(v)}</li>`).join('');
+
+  // news
+  $('newslist').innerHTML = C.news.map(n => `<li><time>${e(n.when)}</time><span>${e(n.what)}</span></li>`).join('');
+
+  // research
+  $('themes').innerHTML = C.themes.map(t => `<div><h3>${e(t.t)}</h3><p>${e(t.d)}</p></div>`).join('');
+  $('cur').textContent = C.experience[0].points[0];
+  $('steps').innerHTML = C.pipeline.map((p, i) => `<li>${e(p)}</li>${i < C.pipeline.length - 1 ? '<li class="ar" aria-hidden="true">→</li>' : ''}`).join('');
+
+  // software
+  const s = C.software;
+  $('conv').textContent = s.converter;
+  $('swkv').innerHTML = [['Analysis modules', s.modules.join(', ')], ['Image inputs', s.inputs.join(', ')], ['Review and reporting', s.review.join(', ')], ['Converter formats', s.formats.join(', ') + ' → Aperio SVS']]
+    .map(([k, v]) => `<li><b>${k}</b>${e(v)}</li>`).join('');
+
+  // publications explorer
+  const all = C.all();
+  $('pubsum').textContent = `${all.length} items: ${C.journals.length} journal articles, ${C.preprints.length} preprints, ${C.conferences.length} conference papers and abstracts, 1 book chapter`;
+  const types = ['All', 'Journal', 'Preprint', 'Conference', 'Book chapter'];
+  const topics = ['All', ...Object.entries(C.count(all, 'topic')).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(x => x[0])];
+  const st = { q: '', type: 'All', topic: 'All', fa: false };
+  const chips = (id, arr, key) => {
+    const el = $(id);
+    el.innerHTML = arr.map(v => `<button type="button" data-v="${e(v)}" aria-pressed="${st[key] === v}">${e(v)}</button>`).join('');
+    el.onclick = ev => { const b = ev.target.closest('button'); if (!b) return; st[key] = b.dataset.v; el.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); };
+  };
+  chips('types', types, 'type'); chips('topics', topics, 'topic');
+  const hi = (html, q) => {
+    if (!q) return html;
+    const rx = new RegExp('(' + e(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+    return html.split(/(<[^>]+>)/).map(x => x.startsWith('<') ? x : x.replace(rx, '<mark>$1</mark>')).join('');
+  };
+  const plain = p => `${p.a} (${p.y}). ${p.t}. ${p.v}${p.d ? ', ' + p.d : ''}.`;
+  const scholarQ = p => 'https://scholar.google.com/scholar?q=' + encodeURIComponent('"' + p.t + '"');
+  let rows = [];
+  const draw = () => {
+    const q = st.q.trim().toLowerCase();
+    rows = all.filter(p => (st.type === 'All' || p.type === st.type) && (st.topic === 'All' || p.topic === st.topic) && (!st.fa || p.first)
+      && (!q || (p.t + ' ' + p.a + ' ' + p.v).toLowerCase().includes(q)));
+    $('count').innerHTML = `<b>${rows.length}</b> of ${all.length} shown`;
+    if (!rows.length) { $('list').innerHTML = '<p class="empty">Nothing matches those filters. Try clearing one.</p>'; return; }
+    const years = [...new Set(rows.map(p => p.y))].sort((a, b) => b - a);
+    $('list').innerHTML = years.map(y => {
+      const r = rows.filter(p => p.y === y);
+      return `<div class="yr"><h3>${y}<small>${r.length} ${r.length === 1 ? 'item' : 'items'}</small></h3><ol>${r.map(p => {
+        const i = all.indexOf(p);
+        const act = p.embargo ? '' : `<span class="act">${p.url ? `<a href="${e(p.url)}">Open ↗</a>` : `<a href="${scholarQ(p)}" title="Search for this paper on Google Scholar">Find on Scholar ↗</a>`}<button type="button" data-cite="${i}">Copy citation</button></span>`;
+        return `<li>
+          <p class="t">${hi(p.url ? `<a href="${e(p.url)}">${e(p.t)}</a>` : e(p.t), q)}</p>
+          <p class="a">${hi(C.au(p.a), q)}</p>
+          <p class="v"><i>${hi(e(p.v), q)}</i>${p.d ? ', ' + e(p.d) : ''}${p.note ? ' · ' + e(p.note) : ''}</p>
+          <div class="row"><span>${e(p.type)}</span><span>${e(p.topic)}</span>${p.first ? '<span class="fa">First author</span>' : ''}${p.embargo ? '<span class="em">Embargoed until presented</span>' : ''}${act}</div></li>`;
+      }).join('')}</ol></div>`;
+    }).join('');
+  };
+  const toast = msg => { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 1600); };
+  const copy = async txt => {
+    try { await navigator.clipboard.writeText(txt); }
+    catch { const ta = document.createElement('textarea'); ta.value = txt; document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+    toast('Citation copied');
+  };
+  $('list').addEventListener('click', ev => { const b = ev.target.closest('[data-cite]'); if (b) copy(plain(all[+b.dataset.cite])); });
+  $('q').addEventListener('input', ev => { st.q = ev.target.value; draw(); });
+  $('fa').addEventListener('change', ev => { st.fa = ev.target.checked; draw(); });
+  $('reset').addEventListener('click', () => { Object.assign(st, { q: '', type: 'All', topic: 'All', fa: false }); $('q').value = ''; $('fa').checked = false; chips('types', types, 'type'); chips('topics', topics, 'topic'); draw(); });
+  draw();
+
+  // cv sections
+  const li = (d, h, o, body) => `<li><span class="d">${e(d)}</span><div><h3>${e(h)}</h3>${o ? `<p class="o">${o}</p>` : ''}${body || ''}</div></li>`;
+  const ul = pts => pts.length ? `<ul>${pts.map(p => `<li>${e(p)}</li>`).join('')}</ul>` : '';
+  $('exp').innerHTML = C.experience.map(x => li(x.dates, x.role, `${e(x.org)}, ${e(x.place)}`, ul(x.points))).join('');
+  $('edu').innerHTML = C.education.map(x => li(x.dates, x.degree, `${e(x.org)}, ${e(x.place)}${x.extra ? '. ' + e(x.extra) : ''}`, x.thesis ? `<p>${x.degree.startsWith('PhD') ? 'Dissertation' : 'Thesis'}: <i>${e(x.thesis)}</i></p>` : '')).join('');
+  $('teach').innerHTML = C.teaching.map(t => li(t.dates, t.title, `${e(t.role)}, ${e(t.org)}${t.extra ? '. ' + e(t.extra) : ''}`, ul(t.points))).join('')
+    + li('Ongoing', 'Mentoring', '', `<p>${e(C.mentoring)}</p>`);
+  $('hon').innerHTML = C.honors.map(h => li(h.d.match(/\d{4}–\d{4}/)?.[0] || 'Grant', h.t, '', `<p>${e(h.d)}</p>`)).join('');
+  $('rev').innerHTML = C.reviewer.map(x => `<li>${e(x)}</li>`).join('');
+  $('methods').innerHTML = C.methods.map(x => `<li>${e(x)}</li>`).join('');
+  $('tools').innerHTML = C.tools.map(x => `<li>${e(x)}</li>`).join('');
+
+  // highlight the section in view
+  const links = [...document.querySelectorAll('#nav a')];
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + en.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id], #contact').forEach(x => io.observe(x));
+}
+</script>
+</body>
+</html>
