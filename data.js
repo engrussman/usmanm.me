@@ -3,19 +3,22 @@
 window.CV = (() => {
   const CV = {
     name: 'Muhammad Usman',
-    full: 'Muhammad Usman, PhD',
+    full: 'Muhammad Usman, Ph.D.',
     role: 'Postdoctoral Scholar',
-    dept: 'Department of Pathology',
+    dept: 'Department of Anesthesiology, Perioperative and Pain Medicine',
+    deptUrl: 'https://med.stanford.edu/anesthesia.html',
+    partner: 'Department of Pathology',
+    partnerUrl: 'https://med.stanford.edu/pathology.html',
     org: 'Stanford University School of Medicine',
     place: 'Stanford, California',
     email: 'usmanm@stanford.edu',
-    scholar: '',   // add his Google Scholar profile URL here
-    linkedin: '',  // add his LinkedIn URL here
+    scholar: 'https://scholar.google.com/citations?user=XD83yUgAAAAJ&hl=en',
+    linkedin: 'https://www.linkedin.com/in/ussmanm/',
     photo: 'photo.jpg', // drop a square photo with this name next to index.html
-    saibo: 'https://saibodx.com',
-    tagline: 'Computer scientist developing AI for diagnostic pathology.',
-    profile: 'Computer scientist developing AI for diagnostic pathology. My current work measures tissue biomarkers from any microscope image, whether a slide-scanner screenshot, a camera image or a phone photograph, and delivers the result through sAIbō, a web platform I developed that pathologists in the department use. I have eight years of academic and industry AI research, most of it in medical imaging: pathology, CT, MRI, radiography and ultrasound.',
-    metrics: { articles: 22, published: 21, inPress: 1, first: 8, citations: 1956, h: 19, i10: 22, asOf: 'December 22, 2026' },
+    saibo: 'https://www.saibodx.com/',
+    tagline: 'Computer scientist building AI for diagnostic pathology.',
+    profile: 'At Stanford, I co‑conceived sAIbō with Prof. Eric Yang and built it: a real-time platform that quantifies biomarkers such as HER2 and Ki‑67 from screenshots, camera images or uploaded scans, with no whole-slide scanner required. Before that, I earned my Ph.D. at Seoul National University and led AI teams at companies in Seoul. In all, I have eight years of academic and industry AI research, most of it in medical imaging.',
+    metrics: { articles: 22, original: 20, reviews: 2, inPress: 1, first: 8, pathologists: 22, cases: 2000, asOf: 'December 2026' },
     modalities: ['Pathology', 'CT', 'MRI', 'Radiography', 'Ultrasound'],
 
     experience: [
@@ -84,7 +87,7 @@ window.CV = (() => {
       { when: 'Autumn 2026', what: 'Taught all six lectures of BIOS 402, with eight new hands-on homework notebooks.' },
       { when: '2026', what: 'Large language models in neonatal parenteral nutrition, published in JAMA Network Open.' },
       { when: '2026', what: 'SSMT-Net for thyroid-nodule segmentation presented at WACV 2026.' },
-      { when: 'Mar 2025', what: 'Joined the Department of Pathology at Stanford University School of Medicine as a postdoctoral scholar.' }
+      { when: 'Mar 2025', what: 'Joined Stanford University School of Medicine as a postdoctoral scholar in Anesthesiology, Perioperative and Pain Medicine, working with the Department of Pathology.' }
     ],
 
     themes: [

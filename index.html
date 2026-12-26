@@ -3,10 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammad Usman, PhD</title>
-<meta name="description" content="Muhammad Usman, PhD: Postdoctoral Scholar in the Department of Pathology at Stanford University School of Medicine, developing AI for diagnostic pathology. Research, sAIbō, publications, teaching and contact.">
-<meta property="og:title" content="Muhammad Usman, PhD">
-<meta property="og:description" content="Computer scientist developing AI for diagnostic pathology. Postdoctoral Scholar, Department of Pathology, Stanford University School of Medicine.">
+<title>Muhammad Usman, Ph.D.</title>
+<meta name="description" content="Muhammad Usman, Ph.D.: Postdoctoral Scholar at Stanford University School of Medicine (Anesthesiology, Perioperative and Pain Medicine, working with Pathology), developing AI for diagnostic pathology and co-creator of sAIbō. Research, publications, teaching and contact.">
+<meta property="og:title" content="Muhammad Usman, Ph.D.">
+<meta property="og:description" content="Computer scientist building AI for diagnostic pathology. Postdoctoral Scholar, Stanford University School of Medicine; co-creator of sAIbō.">
+<meta property="og:url" content="https://usmanm.me/">
+<meta property="og:image" content="https://usmanm.me/photo.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161616'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23ff8a57' text-anchor='middle'%3EMU%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,11 +39,14 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .hero{background:var(--ink);color:#fff}
 .hd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(36px,5vw,72px) clamp(32px,4vw,56px)}
 .who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 24px;align-items:center}
-.ph{grid-row:span 2;width:clamp(88px,9vw,124px);aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,#ffb08a,var(--acc));display:grid;place-items:center;font:600 clamp(30px,3vw,42px) "IBM Plex Serif",serif;color:#fff;position:relative;overflow:hidden;box-shadow:0 0 0 4px #2a2a2a}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-h1{font-size:clamp(38px,5vw,64px);line-height:1.02;margin:0 0 6px;letter-spacing:-.01em}
-.role{margin:0;color:#cfcfcf;font-size:17px}
-.tag{grid-column:1/-1;margin:22px 0 18px;color:#e8e8e8;font-size:18px;max-width:36em}
+.ph{width:clamp(88px,9vw,124px);aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,#ffb08a,var(--acc));display:grid;place-items:center;font:600 clamp(30px,3vw,42px) "IBM Plex Serif",serif;color:#fff;position:relative;overflow:hidden;box-shadow:0 0 0 4px #2a2a2a}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.3);transform-origin:50% 36%}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.02;margin:0;letter-spacing:-.01em}
+.role{grid-column:1/-1;margin:18px 0 0;color:#cfcfcf;font-size:16px;line-height:1.5}
+.role .r1{display:block;color:#fff;font-weight:500;font-size:17px}
+.role a,.tag a{color:inherit;text-decoration-color:rgba(255,138,87,.6)}
+.role a:hover,.tag a:hover{color:var(--acc2)}
+.tag{grid-column:1/-1;margin:18px 0 20px;color:#e8e8e8;font-size:18px;max-width:36em}
 .hl{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
 .hl a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border:1px solid #444;border-radius:8px;text-decoration:none;font-size:15px;color:#fff}
 .hl a:hover{border-color:#fff;color:#fff}
@@ -51,17 +56,14 @@ h1{font-size:clamp(38px,5vw,64px);line-height:1.02;margin:0 0 6px;letter-spacing
 .met b{display:block;font:600 clamp(32px,3.6vw,46px)/1 "IBM Plex Serif",serif}
 .met span{color:#bdbdbd;font-size:14px}
 .met .hot b{color:var(--acc2)}
-.src{grid-column:2;font-size:13px;color:#9a9a9a;margin:-14px 0 0}
+.src{font-size:13px;color:#9a9a9a;margin:10px 0 0}
 
 /* sections */
 .sec{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(20px,4vw,56px);border-top:2px solid var(--ink);padding:24px 0 clamp(48px,6vw,72px)}
 .sec>h2{font-size:26px;line-height:1.15;margin:0}
 .sec>h2 small{display:block;font:400 14px "IBM Plex Sans",sans-serif;color:var(--mute);margin-top:6px}
 main{padding-top:clamp(36px,5vw,64px)}
-.lede{font:500 clamp(20px,2vw,24px)/1.5 "IBM Plex Serif",serif;margin:0 0 24px;max-width:38em}
-.glance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;list-style:none;margin:0;padding:0}
-.glance li{padding:12px 0;border-top:1px solid var(--line)}
-.glance b{display:block;font-size:14px;color:var(--mute);font-weight:500}
+.lede{font:500 clamp(19px,1.9vw,23px)/1.55 "IBM Plex Serif",serif;margin:0;max-width:40em}
 .news{list-style:none;margin:0;padding:0}
 .news li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:12px 0;border-top:1px solid var(--line)}
 .news li:first-child{border-top:0;padding-top:0}
@@ -147,8 +149,59 @@ footer{background:var(--ink);color:#8f8f8f;font-size:14px;border-top:1px solid #
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:20px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;z-index:60}
 
-@media(max-width:980px){.hd{grid-template-columns:1fr}.src{grid-column:1}.sec{grid-template-columns:1fr;gap:16px}.pmain{grid-template-columns:1fr}.side{position:static}.themes{grid-template-columns:1fr}.sw,.cg{grid-template-columns:1fr}}
-@media(max-width:600px){.yr{grid-template-columns:1fr;gap:8px}.glance{grid-template-columns:1fr}.news li,.cv>li{grid-template-columns:1fr;gap:2px}.row .act{margin-left:0;width:100%}.who{grid-template-columns:1fr}.ph{grid-row:auto;margin-bottom:16px}.bar b{display:none}}
+/* sAIbō animation */
+.pp{font:500 14px "IBM Plex Sans",sans-serif;border:1px solid #d6d3cf;background:#fff;color:var(--ink);border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}
+.demo{display:grid;margin:0 0 32px;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);background:var(--ink);color:#fff;border-radius:14px;overflow:hidden}
+.field{position:relative;background:#f1e6ec;display:flex;align-items:center;overflow:hidden}
+.field svg{display:block;width:100%;height:auto;flex:none;overflow:visible}
+.tagill{position:absolute;left:10px;bottom:10px;font-size:12px;background:rgba(255,255,255,.88);color:#333;border-radius:6px;padding:2px 8px}
+.dpanel{padding:clamp(16px,2vw,24px);display:flex;flex-direction:column;gap:16px}
+.dpanel h3{margin:0;font-size:18px}
+.dsteps{list-style:none;margin:0;padding:0;display:grid;gap:9px;counter-reset:s}
+.dsteps li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start;color:#8c8c8c;font-size:15px;line-height:1.35;transition:color .3s}
+.dsteps li::before{counter-increment:s;content:counter(s);width:26px;height:26px;border-radius:50%;border:1px solid #4a4a4a;display:grid;place-items:center;font-size:13px;transition:background .3s,border-color .3s,color .3s}
+.dsteps li.on{color:#fff}
+.dsteps li.on::before{background:var(--acc);border-color:var(--acc);color:#fff}
+.dsteps li.done{color:#cfcfcf}
+.dsteps li.done::before{content:"✓";border-color:var(--acc2);color:var(--acc2)}
+.dsteps small{display:block;font-size:13px;color:#8c8c8c}
+.dread{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#333;border-radius:10px;overflow:hidden;margin:0}
+.dread div{background:#1f1f1f;padding:9px 14px}
+.dread dt{font-size:12px;color:#bdbdbd}
+.dread dd{margin:0;font:600 26px/1.15 "IBM Plex Serif",serif;font-variant-numeric:tabular-nums}
+.dres{margin:0;padding:8px 12px;border-radius:8px;background:rgba(255,138,87,.15);color:var(--acc2);font-weight:600;font-size:15px;opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+.dres.on{opacity:1;transform:none}
+.dpanel .pp{align-self:flex-start;background:none;color:#ddd;border-color:#4a4a4a;min-height:34px;font-size:13px}
+.dsvg .tissue,.dsvg .ovl{transition:opacity .6s ease}
+.dsvg:not(.in) .tissue{opacity:0}
+.dsvg.out .tissue,.dsvg.out .ovl{opacity:0}
+.dsvg .nuc-o{fill:none;stroke:#d9480f;stroke-width:2.4;stroke-linejoin:round;transition:stroke-dashoffset .55s ease}
+.dsvg .ring{fill:none;stroke-width:1.8;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.3);transition:opacity .22s,transform .22s}
+.dsvg .ring.on{opacity:1;transform:scale(1)}
+.dsvg .ring.h{stroke:#111}
+.dsvg .ring.c{stroke:#c8102e}
+.dsvg .scan{opacity:0;transform:translateX(-20px)}
+.dsvg .scan.go{opacity:.55;transform:translateX(560px);transition:transform 1.3s linear,opacity .2s}
+.dsvg .scan.go.gone{opacity:0;transition:opacity .3s}
+.dsvg .corner{fill:none;stroke:#d9480f;stroke-width:3;opacity:0;transition:opacity .3s}
+.dsvg .corner.on{opacity:1}
+.noanim,.noanim *{transition:none!important}
+.dtabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.dtabs button{font:500 14px "IBM Plex Sans",sans-serif;border:1px solid #d6d3cf;background:#fff;color:var(--ink);border-radius:999px;padding:0 16px;min-height:38px;cursor:pointer}
+.dtabs button:hover{border-color:var(--ink)}
+.dtabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.demo[hidden]{display:none}
+.field.ki{background:#f3efea}
+.dsvg .k-o{fill:none;stroke:#3a3a3a;stroke-width:1.5;stroke-dasharray:4 3;opacity:0;transition:opacity .25s,stroke .3s,stroke-width .3s}
+.dsvg .k-o.on{opacity:.75}
+.dsvg .k-o.pos{stroke:#d9480f;stroke-width:2.6;stroke-dasharray:none;opacity:1}
+.dsvg .k-o.neg{stroke:#3f62c8;stroke-width:1.7;stroke-dasharray:none;opacity:.9}
+.dsvg .plus{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.4);transition:opacity .22s,transform .22s}
+.dsvg .plus.on{opacity:1;transform:scale(1)}
+
+@media(max-width:980px){.hd{grid-template-columns:1fr}.sec{grid-template-columns:1fr;gap:16px}.pmain{grid-template-columns:1fr}.side{position:static}.themes{grid-template-columns:1fr}.sw,.cg{grid-template-columns:1fr}}
+@media(max-width:860px){.demo{grid-template-columns:1fr}}
+@media(max-width:600px){.yr{grid-template-columns:1fr;gap:8px}.news li,.cv>li{grid-template-columns:1fr;gap:2px}.row .act{margin-left:0;width:100%}.who{grid-template-columns:1fr}.ph{grid-row:auto;margin-bottom:16px}.bar b{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.bar,.side,.row .act,#toast{display:none}.hero,.contact,footer{background:#fff;color:#000}.pmain{grid-template-columns:1fr}}
 </style>
@@ -157,8 +210,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="wrap">
-    <b>Muhammad Usman, PhD</b>
-    <nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#news">News</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#saibo">sAIbō</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#honors">Honors</a><a href="#contact">Contact</a></nav>
+    <b>Muhammad Usman, Ph.D.</b>
+    <nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#news">News</a><a href="#saibo">sAIbō</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#honors">Honors</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
@@ -166,13 +219,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="wrap hd">
     <div class="who">
       <div class="ph" id="ph" role="img" aria-label="Muhammad Usman">MU</div>
-      <h1>Muhammad Usman, PhD</h1>
-      <p class="role">Postdoctoral Scholar, Department of Pathology<br>Stanford University School of Medicine</p>
-      <p class="tag">Computer scientist developing AI for diagnostic pathology: measuring tissue biomarkers from any microscope image.</p>
+      <h1>Muhammad Usman, Ph.D.</h1>
+      <p class="role"><span class="r1">Postdoctoral Scholar, Stanford University School of Medicine</span><a href="https://med.stanford.edu/anesthesia.html">Anesthesiology, Perioperative and Pain Medicine</a>, working with <a href="https://med.stanford.edu/pathology.html">Pathology</a></p>
+      <p class="tag">Computer scientist building AI for diagnostic pathology.</p>
       <div class="hl" id="hl"></div>
     </div>
-    <div class="met" id="met"></div>
-    <p class="src" id="src"></p>
+    <div class="stats">
+      <div class="met" id="met"></div>
+      <p class="src" id="src"></p>
+    </div>
   </div>
 </section>
 
@@ -181,13 +236,78 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <h2>About</h2>
     <div>
       <p class="lede" id="profile"></p>
-      <ul class="glance" id="glance"></ul>
     </div>
   </section>
 
   <section class="sec" id="news">
     <h2>News</h2>
     <ul class="news" id="newslist"></ul>
+  </section>
+
+  <section class="sec" id="saibo">
+    <h2>sAIbō<small>Recent work · research software</small></h2>
+    <div>
+    <div class="demos" id="demos">
+    <div class="dtabs" role="tablist" aria-label="sAIbō modules">
+      <button type="button" role="tab" id="tab-her2" aria-controls="demo-her2" aria-selected="true">HER2 dual ISH</button>
+      <button type="button" role="tab" id="tab-ki67" aria-controls="demo-ki67" aria-selected="false" tabindex="-1">Ki-67</button>
+    </div>
+    <div class="demo" id="demo-her2" role="tabpanel" aria-labelledby="tab-her2">
+      <div class="field">
+        <svg class="dsvg" viewBox="0 0 560 360" role="img" aria-label="Illustration: sAIbō takes a HER2 dual ISH image, finds the cell nuclei, detects black HER2 and red CEP17 signals in each cell and reports the HER2 to CEP17 ratio"></svg>
+        <span class="tagill">Illustration, not patient data</span>
+      </div>
+      <div class="dpanel">
+        <h3>How sAIbō reads a HER2 dual ISH image</h3>
+        <ol class="dsteps">
+          <li><span>Image in<small>Screenshot, camera photo or upload</small></span></li>
+          <li><span>Find the cell nuclei</span></li>
+          <li><span>Detect signals in each cell<small>HER2 black · CEP17 red</small></span></li>
+          <li><span>Count per cell and report the ratio</span></li>
+        </ol>
+        <dl class="dread">
+          <div><dt>Cells</dt><dd>0</dd></div>
+          <div><dt>HER2 / CEP17 ratio</dt><dd>–</dd></div>
+          <div><dt>HER2 signals</dt><dd>0</dd></div>
+          <div><dt>CEP17 signals</dt><dd>0</dd></div>
+        </dl>
+        <p class="dres">Ratio ≥ 2.0: HER2 amplified</p>
+        <button type="button" class="pp">Pause</button>
+      </div>
+    </div>
+    <div class="demo" id="demo-ki67" role="tabpanel" aria-labelledby="tab-ki67" hidden>
+      <div class="field ki">
+        <svg class="dsvg" viewBox="0 0 560 360" role="img" aria-label="Illustration: sAIbō takes a Ki-67 stained image, finds every tumor nucleus, classifies brown nuclei as Ki-67 positive and blue nuclei as negative, and reports the Ki-67 index"></svg>
+        <span class="tagill">Illustration, not patient data</span>
+      </div>
+      <div class="dpanel">
+        <h3>How sAIbō scores a Ki-67 image</h3>
+        <ol class="dsteps">
+          <li><span>Image in<small>Screenshot, camera photo or upload</small></span></li>
+          <li><span>Find every tumor nucleus</span></li>
+          <li><span>Classify each nucleus<small>Brown: Ki-67 positive · Blue: negative</small></span></li>
+          <li><span>Report the Ki-67 index<small>Positive nuclei ÷ all nuclei</small></span></li>
+        </ol>
+        <dl class="dread">
+          <div><dt>Nuclei</dt><dd>0</dd></div>
+          <div><dt>Ki-67 index</dt><dd>–</dd></div>
+          <div><dt>Positive</dt><dd>0</dd></div>
+          <div><dt>Negative</dt><dd>0</dd></div>
+        </dl>
+        <p class="dres"></p>
+        <button type="button" class="pp">Pause</button>
+      </div>
+    </div>
+    </div>
+    <div class="sw">
+      <div>
+        <p><b>sAIbō</b> provides AI-assisted biomarker quantification for pathologists, and is the platform through which pathologists in the department use these methods. It accepts pasted screenshots, camera capture and uploaded files, so no whole-slide scanner is required.</p>
+        <p id="conv"></p>
+        <a class="btn" href="https://saibodx.com">Visit saibodx.com ↗</a>
+      </div>
+      <ul class="kv" id="swkv"></ul>
+    </div>
+    </div>
   </section>
 
   <section class="sec" id="experience">
@@ -200,6 +320,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <ul class="cv" id="edu"></ul>
   </section>
 
+  <section class="sec" id="teaching">
+    <h2>Teaching and mentoring</h2>
+    <ul class="cv" id="teach"></ul>
+  </section>
+
   <section class="sec" id="research">
     <h2>Research<small>Medical imaging AI, now focused on pathology</small></h2>
     <div>
@@ -207,18 +332,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <h3 class="subh">Current project: HER2 dual ISH quantification</h3>
       <p style="margin:0;max-width:44em" id="cur"></p>
       <ul class="steps" id="steps"></ul>
-    </div>
-  </section>
-
-  <section class="sec" id="saibo">
-    <h2>sAIbō<small>Research software</small></h2>
-    <div class="sw">
-      <div>
-        <p><b>sAIbō</b> provides AI-assisted biomarker quantification for pathologists, and is the platform through which pathologists in the department use these methods. It accepts pasted screenshots, camera capture and uploaded files, so no whole-slide scanner is required.</p>
-        <p id="conv"></p>
-        <a class="btn" href="https://saibodx.com">Visit saibodx.com ↗</a>
-      </div>
-      <ul class="kv" id="swkv"></ul>
     </div>
   </section>
 
@@ -237,11 +350,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div id="list"></div>
       </div>
     </div>
-  </section>
-
-  <section class="sec" id="teaching">
-    <h2>Teaching and mentoring</h2>
-    <ul class="cv" id="teach"></ul>
   </section>
 
   <section class="sec" id="honors">
@@ -275,30 +383,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <footer><div class="wrap"><span>© 2026 Muhammad Usman</span><span id="upd">Last updated December 2026</span></div></footer>
 <div id="toast" hidden></div>
 
-<script src="data.js"></script>
+<script src="data.js?v=2026122503"></script>
 <script>
 {
   const C = CV, e = C.esc, $ = id => document.getElementById(id), m = C.metrics;
 
   // photo: show photo.jpg if it exists, otherwise the initials stay
-  if (C.photo) { const im = new Image(); im.alt = ''; im.onload = () => $('ph').append(im); im.src = C.photo; }
+  if (C.photo && !$('ph').querySelector('img')) { const im = new Image(); im.alt = ''; im.onload = () => $('ph').append(im); im.src = C.photo; }
 
   // links (empty URLs are skipped)
-  $('hl').innerHTML = [['pri', 'mailto:' + C.email, C.email], ['', C.saibo, 'sAIbō ↗'], ['', C.scholar, 'Google Scholar ↗'], ['', C.linkedin, 'LinkedIn ↗']]
+  $('hl').innerHTML = [['pri', 'mailto:' + C.email, C.email], ['', C.scholar, 'Google Scholar ↗'], ['', C.linkedin, 'LinkedIn ↗'], ['', C.saibo, 'sAIbō ↗']]
     .filter(x => x[1]).map(([c, u, t]) => `<a class="${c}" href="${e(u)}">${e(t)}</a>`).join('');
-  $('met').innerHTML = [[m.articles, 'Journal articles'], [m.first, 'As first author'], [m.citations.toLocaleString('en-US'), 'Citations', 'hot'], [m.h, 'h-index']]
+  $('met').innerHTML = [[m.cases.toLocaleString('en-US'), 'Cases analyzed in sAIbō', 'hot'], [m.pathologists, 'Stanford pathologists use sAIbō']]
     .map(([n, l, c]) => `<div class="${c || ''}"><b>${n}</b><span>${l}</span></div>`).join('');
-  $('src').textContent = `Google Scholar, ${m.asOf}. i10-index ${m.i10}.`;
+  $('src').textContent = `sAIbō usage as of ${m.asOf}.`;
 
   // about
   $('profile').textContent = C.profile;
-  $('glance').innerHTML = [
-    ['Current position', 'Postdoctoral Scholar, Department of Pathology, Stanford University School of Medicine (since March 2025)'],
-    ['PhD', 'Computer Science and Engineering, Seoul National University, 2023'],
-    ['Imaging experience', C.modalities.join(', ')],
-    ['Teaching', 'BIOS 402: An Overview of AI for Computational Pathology']
-  ].map(([k, v]) => `<li><b>${k}</b>${e(v)}</li>`).join('');
-
   // news
   $('newslist').innerHTML = C.news.map(n => `<li><time>${e(n.when)}</time><span>${e(n.what)}</span></li>`).join('');
 
@@ -382,6 +483,156 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + en.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main section[id], #contact').forEach(x => io.observe(x));
 }
+</script>
+<script>
+// sAIbō illustrations: drawn from scratch, no patient data
+(() => {
+  const wrap = document.getElementById('demos'); if (!wrap) return;
+  const NS = 'http://www.w3.org/2000/svg', reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const mk = svg => (n, a, p) => { const x = document.createElementNS(NS, n); for (const k in a) x.setAttribute(k, a[k]); (p || svg).append(x); return x; };
+  const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const pt = (n, u, v) => { const r = n.a * Math.PI / 180, X = u * n.rx, Y = v * n.ry; return [n.x + X * Math.cos(r) - Y * Math.sin(r), n.y + X * Math.sin(r) + Y * Math.cos(r)]; };
+  const blobber = rnd => (n, s = 1) => { // irregular closed curve around an ellipse
+    const k = 10, P = []; for (let i = 0; i < k; i++) { const t = i / k * 2 * Math.PI, j = 1 + (rnd() - .5) * .14; P.push(pt(n, Math.cos(t) * j * s, Math.sin(t) * j * s)); }
+    let d = `M${P[0][0].toFixed(1)},${P[0][1].toFixed(1)}`;
+    for (let i = 0; i < k; i++) { const p0 = P[(i - 1 + k) % k], p1 = P[i], p2 = P[(i + 1) % k], p3 = P[(i + 2) % k];
+      d += `C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)},${(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)},${(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`; }
+    return d + 'Z';
+  };
+  const frame = (el, ovl) => ({
+    scan: el('rect', { x: 0, y: 0, width: 3, height: 360, fill: '#d9480f', class: 'scan' }, ovl),
+    corners: ['M14,44V14H44', 'M516,14H546V44', 'M546,316V346H516', 'M44,346H14V316'].map(d => el('path', { d, class: 'corner' }, ovl))
+  });
+
+  // HER2 dual ISH: black HER2 and red CEP17 signals per nucleus
+  const her2 = ({ svg, step, set, res }) => {
+    const el = mk(svg), rnd = rng(7), blob = blobber(rnd);
+    const N = [
+      { x: 92, y: 88, rx: 46, ry: 34, a: -20, h: 6, c: 2 }, { x: 212, y: 72, rx: 40, ry: 30, a: 15, h: 5, c: 2 },
+      { x: 342, y: 96, rx: 48, ry: 33, a: -8, h: 4, c: 2 }, { x: 470, y: 82, rx: 42, ry: 31, a: 25, h: 7, c: 3 },
+      { x: 118, y: 238, rx: 44, ry: 33, a: 10, h: 3, c: 2 }, { x: 250, y: 214, rx: 47, ry: 35, a: -25, h: 6, c: 2 },
+      { x: 384, y: 250, rx: 43, ry: 32, a: 5, h: 5, c: 2 }, { x: 492, y: 252, rx: 38, ry: 29, a: -15, h: 4, c: 1 }
+    ];
+    el('defs', {}).innerHTML = '<radialGradient id="gN" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#8a80c4"/><stop offset="1" stop-color="#574b96"/></radialGradient><filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>';
+    const tissue = el('g', { class: 'tissue' });
+    for (let i = 0; i < 34; i++) el('ellipse', { cx: rnd() * 600 - 20, cy: rnd() * 760 - 200, rx: 40 + rnd() * 50, ry: 26 + rnd() * 30, fill: '#e7d3de', opacity: .55 }, tissue);
+    [[300, 330], [540, 170], [22, 165], [175, 330], [60, -60], [250, -90], [430, -50], [130, 430], [330, 460], [520, 420], [-10, 520], [470, -150]]
+      .forEach(([x, y]) => el('path', { d: blob({ x, y, rx: 32, ry: 23, a: rnd() * 60 - 30 }), fill: '#a69bd0', opacity: .42, filter: 'url(#soft)' }, tissue));
+    const ovl = el('g', { class: 'ovl' }), sigs = [], outl = [];
+    N.forEach(n => {
+      el('path', { d: blob(n), fill: 'url(#gN)', opacity: .9 }, tissue);
+      for (let i = 0; i < 5; i++) { const [x, y] = pt(n, (rnd() - .5) * 1.3, (rnd() - .5) * 1.3); el('circle', { cx: x, cy: y, r: 2 + rnd() * 2.5, fill: '#45397e', opacity: .35 }, tissue); }
+      const placed = [];
+      const put = type => { for (let t = 0; t < 200; t++) { const a = rnd() * 2 * Math.PI, r = Math.sqrt(rnd()) * .7; const [x, y] = pt(n, Math.cos(a) * r, Math.sin(a) * r);
+        if (placed.every(q => (q[0] - x) ** 2 + (q[1] - y) ** 2 > 110)) { placed.push([x, y]); el('circle', { cx: x, cy: y, r: type === 'h' ? 4.3 : 4, fill: type === 'h' ? '#141414' : '#d32f3c' }, tissue); sigs.push({ x, y, type }); return; } } };
+      for (let i = 0; i < n.h; i++) put('h'); for (let i = 0; i < n.c; i++) put('c');
+      outl.push(el('path', { d: blob(n, 1.12), class: 'nuc-o' }, ovl));
+    });
+    sigs.sort((a, b) => a.x - b.x).forEach(s => { s.el = el('circle', { cx: s.x, cy: s.y, r: 8, class: 'ring ' + s.type }, ovl); });
+    const { scan, corners } = frame(el, ovl);
+    outl.forEach(o => { o.L = o.getTotalLength(); o.style.strokeDasharray = o.L; o.style.strokeDashoffset = o.L; });
+    const H = N.reduce((s, n) => s + n.h, 0), C = N.reduce((s, n) => s + n.c, 0), R = (H / C).toFixed(2);
+    let nh = 0, np = 0, nc = 0; const show = (r = '–') => set([nc, r, nh, np]);
+    const ev = [], T1 = 1400, TN = 1700, T2 = 3300, TS = 3400, dS = 42, T3 = TS + sigs.length * dS + 400, TR = T3 + 800, TE = TR + 4200;
+    ev.push([0, () => { svg.classList.add('in'); step(0); corners.forEach(c => c.classList.add('on')); }]);
+    ev.push([T1, () => { corners.forEach(c => c.classList.remove('on')); step(1); scan.classList.add('go'); }]);
+    ev.push([T1 + 1400, () => scan.classList.add('gone')]);
+    outl.forEach((o, i) => { ev.push([TN + i * 150, () => { o.style.strokeDashoffset = 0; }]); ev.push([TN + i * 150 + 300, () => { nc++; show(); }]); });
+    ev.push([T2, () => step(2)]);
+    sigs.forEach((s, i) => ev.push([TS + i * dS, () => { s.el.classList.add('on'); s.type === 'h' ? nh++ : np++; show(); }]));
+    ev.push([T3, () => step(3)]);
+    ev.push([T3 + 300, () => show(R)]);
+    ev.push([TR, () => res.classList.add('on')]);
+    ev.push([TE, () => svg.classList.add('out')]);
+    const reset = () => { scan.classList.remove('go', 'gone'); corners.forEach(c => c.classList.remove('on')); sigs.forEach(s => s.el.classList.remove('on')); outl.forEach(o => { o.style.strokeDashoffset = o.L; }); nh = np = nc = 0; show(); };
+    return { ev, TE, TL: TE + 700, reset };
+  };
+
+  // Ki-67: brown (positive) versus blue (negative) tumor nuclei
+  const ki67 = ({ svg, step, set, res }) => {
+    const el = mk(svg), rnd = rng(23), blob = blobber(rnd);
+    el('defs', {}).innerHTML = '<radialGradient id="gNeg" cx="42%" cy="38%" r="68%"><stop offset="0" stop-color="#a39bd3"/><stop offset="1" stop-color="#6259a6"/></radialGradient><radialGradient id="gPos" cx="42%" cy="38%" r="68%"><stop offset="0" stop-color="#b8743f"/><stop offset="1" stop-color="#6f3815"/></radialGradient><filter id="soft2"><feGaussianBlur stdDeviation="2"/></filter>';
+    const tissue = el('g', { class: 'tissue' });
+    for (let i = 0; i < 30; i++) el('ellipse', { cx: rnd() * 600 - 20, cy: rnd() * 760 - 200, rx: 50 + rnd() * 60, ry: 18 + rnd() * 22, fill: '#e3dad6', opacity: .55, transform: `rotate(${(rnd() * 50 - 25).toFixed(0)} 280 180)` }, tissue);
+    const N = [];
+    for (let t = 0; N.length < 30 && t < 4000; t++) {
+      const n = { x: 38 + rnd() * 484, y: 36 + rnd() * 288, rx: 15 + rnd() * 6, ry: 11 + rnd() * 5, a: rnd() * 180 - 90 };
+      if (N.every(m => (m.x - n.x) ** 2 + (m.y - n.y) ** 2 > 47 ** 2)) N.push(n);
+    }
+    const idx = N.map((_, i) => i).sort(() => rnd() - .5).slice(0, 9); idx.forEach(i => { N[i].pos = true; });
+    [[20, 20], [545, 30], [540, 340], [15, 345], [280, -40], [280, 400]].forEach(([x, y]) => el('path', { d: blob({ x, y, rx: 18, ry: 13, a: rnd() * 90 }), fill: '#9d95cc', opacity: .38, filter: 'url(#soft2)' }, tissue));
+    const ovl = el('g', { class: 'ovl' });
+    N.forEach(n => {
+      el('path', { d: blob(n), fill: n.pos ? 'url(#gPos)' : 'url(#gNeg)', opacity: .93 }, tissue);
+      for (let i = 0; i < 3; i++) { const [x, y] = pt(n, (rnd() - .5) * 1.2, (rnd() - .5) * 1.2); el('circle', { cx: x, cy: y, r: 1.6 + rnd() * 1.8, fill: n.pos ? '#4f260c' : '#463c86', opacity: .4 }, tissue); }
+      n.o = el('path', { d: blob(n, 1.3), class: 'k-o' }, ovl);
+      if (n.pos) { const [x, y] = pt(n, .95, -.95); const g = el('g', { class: 'plus' }, ovl); el('circle', { cx: x, cy: y, r: 7, fill: '#d9480f' }, g); el('path', { d: `M${x - 3.5},${y}H${x + 3.5}M${x},${y - 3.5}V${y + 3.5}`, stroke: '#fff', 'stroke-width': 1.8 }, g); n.p = g; }
+    });
+    N.sort((a, b) => a.x - b.x);
+    const { scan, corners } = frame(el, ovl);
+    const P = N.filter(n => n.pos).length, IDX = Math.round(P / N.length * 100);
+    res.textContent = `Ki-67 index ${IDX}%: ${P} of ${N.length} nuclei positive`;
+    let nn = 0, np = 0, ng = 0; const show = (r = '–') => set([nn, r, np, ng]);
+    const ev = [], T1 = 1400, TN = 1700, dN = 32, T2 = TN + N.length * dN + 500, TC = T2 + 150, dC = 60, T3 = TC + N.length * dC + 400, TR = T3 + 800, TE = TR + 4200;
+    ev.push([0, () => { svg.classList.add('in'); step(0); corners.forEach(c => c.classList.add('on')); }]);
+    ev.push([T1, () => { corners.forEach(c => c.classList.remove('on')); step(1); scan.classList.add('go'); }]);
+    ev.push([T1 + 1400, () => scan.classList.add('gone')]);
+    N.forEach((n, i) => ev.push([TN + i * dN, () => { n.o.classList.add('on'); nn++; show(); }]));
+    ev.push([T2, () => step(2)]);
+    N.forEach((n, i) => ev.push([TC + i * dC, () => { n.o.classList.add(n.pos ? 'pos' : 'neg'); if (n.pos) { n.p.classList.add('on'); np++; } else ng++; show(); }]));
+    ev.push([T3, () => step(3)]);
+    ev.push([T3 + 300, () => show(IDX + '%')]);
+    ev.push([TR, () => res.classList.add('on')]);
+    ev.push([TE, () => svg.classList.add('out')]);
+    const reset = () => { scan.classList.remove('go', 'gone'); corners.forEach(c => c.classList.remove('on')); N.forEach(n => { n.o.classList.remove('on', 'pos', 'neg'); if (n.p) n.p.classList.remove('on'); }); nn = np = ng = 0; show(); };
+    return { ev, TE, TL: TE + 700, reset };
+  };
+
+  // shared timeline runner for one panel
+  const runner = (root, build) => {
+    const svg = root.querySelector('svg'), btn = root.querySelector('.pp'), steps = [...root.querySelectorAll('.dsteps li')], res = root.querySelector('.dres'), dd = [...root.querySelectorAll('.dread dd')];
+    const step = i => steps.forEach((s, j) => { s.classList.toggle('on', j === i); s.classList.toggle('done', j < i); });
+    svg.replaceChildren(); btn.hidden = false; root.classList.remove('noanim');
+    const spec = build({ svg, step, res, set: v => v.forEach((x, i) => { dd[i].textContent = x; }) });
+    const ev = spec.ev.sort((a, b) => a[0] - b[0]);
+    let t0 = 0, k = 0, raf = 0, running = false, pausedAt = 0;
+    const clear = () => { root.classList.add('noanim'); svg.classList.remove('in', 'out'); step(-1); res.classList.remove('on'); spec.reset(); void root.offsetWidth; root.classList.remove('noanim'); };
+    const r = {
+      btn, userPaused: false, onLoop: null,
+      tick: now => { const t = now - t0; while (k < ev.length && ev[k][0] <= t) ev[k++][1]();
+        if (t >= spec.TL) { if (r.onLoop && r.onLoop()) return; clear(); t0 = now; k = 0; }
+        raf = requestAnimationFrame(r.tick); },
+      start() { r.stop(); clear(); k = 0; pausedAt = 0; running = true; t0 = performance.now(); raf = requestAnimationFrame(r.tick); },
+      play() { if (running || r.userPaused) return; running = true; t0 = performance.now() - pausedAt; raf = requestAnimationFrame(r.tick); },
+      stop() { if (!running) return; running = false; cancelAnimationFrame(raf); pausedAt = performance.now() - t0; },
+      still() { r.stop(); clear(); root.classList.add('noanim'); ev.forEach(e => { if (e[0] < spec.TE) e[1](); }); btn.hidden = true; }
+    };
+    return r;
+  };
+
+  const roots = [document.getElementById('demo-her2'), document.getElementById('demo-ki67')];
+  const tabs = [document.getElementById('tab-her2'), document.getElementById('tab-ki67')];
+  const demos = [runner(roots[0], her2), runner(roots[1], ki67)];
+  let active = 0, visible = false, auto = true;
+  const select = (i, byUser) => {
+    if (byUser) auto = false;
+    demos[active].stop(); active = i;
+    tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === i); t.tabIndex = j === i ? 0 : -1; });
+    roots.forEach((rt, j) => { rt.hidden = j !== i; });
+    if (reduce) { demos[i].still(); return; }
+    demos[i].start(); if (!visible || demos[i].userPaused) demos[i].stop();
+  };
+  demos.forEach((d, i) => {
+    d.onLoop = () => { if (!auto) return false; select((i + 1) % demos.length); return true; };
+    d.btn.addEventListener('click', () => { d.userPaused = !d.userPaused; d.btn.textContent = d.userPaused ? 'Play' : 'Pause'; auto = false; d.userPaused ? d.stop() : d.play(); });
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(i, true));
+    t.addEventListener('keydown', e => { if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return; const j = (i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length; select(j, true); tabs[j].focus(); });
+  });
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; if (reduce) return; visible ? demos[active].play() : demos[active].stop(); }, { threshold: .25 }).observe(wrap);
+  select(0, false);
+})();
 </script>
 </body>
 </html>
